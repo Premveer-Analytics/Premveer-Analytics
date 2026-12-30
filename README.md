@@ -4,7 +4,7 @@
 
 I turn business questions into clear requirements, measurable KPIs and dashboards that teams can build, track and act on.
 
-📍 Indore, India · Open to Business Analyst roles (on-site, hybrid or remote) · [LinkedIn](https://www.linkedin.com/in/premveeryadavofficial/) · premveer770@gmail.com
+📍 Based in Indore · Open to Business Analyst roles across India (on-site, hybrid or remote) · [Portfolio](https://premveer-analytics.github.io) · [Portfolio](https://premveer-analytics.github.io) · [LinkedIn](https://www.linkedin.com/in/premveeryadavofficial/) · premveer770@gmail.com
 
 ---
 
