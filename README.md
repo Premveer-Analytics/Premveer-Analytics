@@ -131,7 +131,6 @@ Interactive Excel workbook for a 4-store retailer with a store filter, KPI cards
 | [Global Superstore Sales Analysis](https://github.com/Premveer-Analytics/Global-Superstore-Sales-Analysis-PowerBI) | Dashboards on global sales, profit-driving categories and inventory decisions | Power BI |
 | [Layoffs Data Project](https://github.com/Premveer-Analytics/Layoffs-Data-Project-SQL) | Cleaning and analysis of global layoffs by industry, company and time | SQL |
 | [International Debt Analysis](https://github.com/Premveer-Analytics/International-Debt-SQL-Analysis) | Country-wise debt totals and key indicators from global debt statistics | SQL |
-| [WattWise](https://github.com/WattWiseSolutions/WattWise) | Energy-use and billing estimator with SQL-backed reporting | Java, SQL |
 
 </details>
 
