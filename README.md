@@ -17,7 +17,7 @@ I turn business questions into clear requirements, measurable KPIs and dashboard
 
 ## 👤 About me
 
-Business Analyst with **~2 years of experience** working between product, operations and data. I gather and document requirements, map how processes really run, define the KPIs that matter and build the reporting behind decisions. Currently at **Learner Aid**, supporting product and operations teams across **5 international markets** and **500+ universities**.
+Business Analyst with **~2 years of experience** working between product, operations and data. I gather and document requirements, map how processes really run, define the KPIs that matter and build the reporting behind decisions, using generative AI tools such as Claude, ChatGPT and Copilot to research, draft and analyse faster. Currently at **Learner Aid**, supporting product and operations teams across **5 international markets** and **500+ universities**.
 
 <table>
 <tr>
@@ -37,6 +37,7 @@ Business Analyst with **~2 years of experience** working between product, operat
 - Gap & root cause analysis
 - Business cases & prioritisation
 - Process automation
+- AI-assisted analysis (Claude, ChatGPT, Copilot)
 
 </td>
 <td width="33%" valign="top">
@@ -73,7 +74,7 @@ Business Analyst with **~2 years of experience** working between product, operat
 | **Business analysis** | ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white) ![Confluence](https://img.shields.io/badge/Confluence-172B4D?style=flat-square&logo=confluence&logoColor=white) ![MS Visio](https://img.shields.io/badge/MS%20Visio-3955A3?style=flat-square) ![BRD](https://img.shields.io/badge/BRD%20%2F%20FRD-6E5494?style=flat-square) ![UAT](https://img.shields.io/badge/UAT-6E5494?style=flat-square) |
 | **Data & BI** | ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white) ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-336791?style=flat-square&logo=postgresql&logoColor=white) ![Power BI](https://img.shields.io/badge/Power%20BI-F2C811?style=flat-square) ![DAX](https://img.shields.io/badge/DAX-F2C811?style=flat-square) ![Excel](https://img.shields.io/badge/Advanced%20Excel-217346?style=flat-square) ![Power Query](https://img.shields.io/badge/Power%20Query-217346?style=flat-square) ![Tableau](https://img.shields.io/badge/Tableau-E97627?style=flat-square) ![Python](https://img.shields.io/badge/Python%20(Pandas)-3776AB?style=flat-square&logo=python&logoColor=white) |
 | **Methods** | ![Agile](https://img.shields.io/badge/Agile%20%2F%20Scrum-0E7C86?style=flat-square) ![SDLC](https://img.shields.io/badge/SDLC-0E7C86?style=flat-square) ![MoSCoW](https://img.shields.io/badge/MoSCoW-0E7C86?style=flat-square) ![Process Mapping](https://img.shields.io/badge/Process%20Mapping-0E7C86?style=flat-square) |
-| **AI & automation** | ![GenAI](https://img.shields.io/badge/Generative%20AI-412991?style=flat-square) ![Copilot](https://img.shields.io/badge/Copilot-412991?style=flat-square) ![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square) |
+| **AI & automation** | ![Generative AI](https://img.shields.io/badge/Generative%20AI-412991?style=flat-square) ![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white) ![ChatGPT](https://img.shields.io/badge/ChatGPT-10A37F?style=flat-square) ![Microsoft Copilot](https://img.shields.io/badge/Microsoft%20Copilot-0078D4?style=flat-square) ![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white) ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-412991?style=flat-square) ![AI use-case identification](https://img.shields.io/badge/AI%20use--case%20identification-412991?style=flat-square) ![Power Automate](https://img.shields.io/badge/Power%20Automate-0066FF?style=flat-square) |
 
 ---
 
